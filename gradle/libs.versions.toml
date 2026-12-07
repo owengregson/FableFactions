@@ -20,7 +20,7 @@ bstats = "3.2.1"
 # compileOnly soft-dep only, never shaded: the typed FableExpansion supertype.
 placeholderapi = "2.12.3"
 annotations = "26.1.0"
-junit = "5.14.4"
+junit = "5.14.5"
 jqwik = "1.10.2"
 archunit = "1.5.1"
 asm = "9.11.1"
